@@ -3,6 +3,8 @@
 A simple 10-LED chaser circuit built around two classic ICs: the **NE555 timer** and the **CD4017 decade counter**.
 
 The NE555 generates the clock signal, while the CD4017 uses that signal to drive the LEDs one after another, creating the classic LED chaser effect.
+
+
 ![Final](Resources/20260905_172528.jpg)
 
 ## Samples
